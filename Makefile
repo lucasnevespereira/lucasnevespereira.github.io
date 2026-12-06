@@ -1,10 +1,11 @@
 .PHONY: build dev clean
 
 build:
-	inkssg build .
+	go run .
 
+# The inkssg CLI at the version in go.mod, so nothing to install.
 dev:
-	inkssg serve .
+	go run github.com/snowztech/inkssg/cmd/inkssg serve .
 
 clean:
 	rm -rf public

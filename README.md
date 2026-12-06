@@ -2,15 +2,9 @@
 
 Personal site at [lucasnp.dev](https://lucasnp.dev), built with [inkssg](https://github.com/snowztech/inkssg).
 
-## Setup
-
-```
-go install github.com/snowztech/inkssg/cmd/inkssg@v0.3.2
-```
-
-Use the same version as the `Deploy` workflow, so what you preview is what gets published.
-
 ## Preview
+
+You only need Go. The inkssg version is pinned in `go.mod`, for your machine and for the deploy.
 
 ```
 make dev
@@ -18,7 +12,13 @@ make dev
 
 Serves the site at http://localhost:3000 and reloads the page as you edit. The snowz page is at http://localhost:3000/snowz.html.
 
-`make build` renders `pages/index/content.md` with the `minimal` theme into `public/` without serving it. Site data lives in `ink.yaml`.
+`make build` runs `main.go`, which renders `pages/index/content.md` with the `minimal` theme into `public/`. Site data lives in `ink.yaml`.
+
+## Updating inkssg
+
+```
+go get github.com/snowztech/inkssg@latest && go mod tidy
+```
 
 ## Files
 
