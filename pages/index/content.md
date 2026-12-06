@@ -23,5 +23,5 @@ I build open-source tools, lately under [snowztech](https://snowztech.com). I lo
 - **[dashmin](https://github.com/lucasnevespereira/dashmin)** terminal database metrics
 - **[meffin](https://meffin.app)** budget tracker
 - **[autoremind](https://autoremind.app)** sms reminders
-- **[ink](https://github.com/snowztech/inkssg)** static site generator, builds this page
+- **[ink](https://inkssg.snowztech.com)** static site generator, builds this page
 - **[workout.cool](https://github.com/Snouzy/workout-cool)** fitness tracker, maintainer
