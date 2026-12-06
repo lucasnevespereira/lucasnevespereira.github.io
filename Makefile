@@ -1,7 +1,10 @@
-.PHONY: site clean
+.PHONY: build dev clean
 
-site:
-	go run main.go
+build:
+	inkssg build .
+
+dev:
+	inkssg serve .
 
 clean:
 	rm -rf public

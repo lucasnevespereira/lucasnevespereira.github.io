@@ -2,22 +2,23 @@
 
 Personal site at [lucasnp.dev](https://lucasnp.dev), built with [inkssg](https://github.com/snowztech/inkssg).
 
-## Build
+## Setup
 
 ```
-make site
+go install github.com/snowztech/inkssg/cmd/inkssg@v0.3.2
 ```
 
-Renders `pages/index/content.md` with the `minimal` theme into `public/`. Site data lives in `ink.yaml`.
+Use the same version as the `Deploy` workflow, so what you preview is what gets published.
 
 ## Preview
 
 ```
-python3 -m http.server 8000 --directory public
+make dev
 ```
 
-- Main site: http://localhost:8000
-- snowz page: http://localhost:8000/snowz.html
+Serves the site at http://localhost:3000 and reloads the page as you edit. The snowz page is at http://localhost:3000/snowz.html.
+
+`make build` renders `pages/index/content.md` with the `minimal` theme into `public/` without serving it. Site data lives in `ink.yaml`.
 
 ## Files
 
