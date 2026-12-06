@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
-      - run: make site
+      - run: make build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

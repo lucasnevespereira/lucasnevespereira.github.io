@@ -2,22 +2,23 @@
 
 Personal site at [lucasnp.dev](https://lucasnp.dev), built with [inkssg](https://github.com/snowztech/inkssg).
 
-## Build
-
-```
-make site
-```
-
-Renders `pages/index/content.md` with the `minimal` theme into `public/`. Site data lives in `ink.yaml`.
-
 ## Preview
 
+You only need Go. The inkssg version is pinned in `go.mod`, for your machine and for the deploy.
+
 ```
-python3 -m http.server 8000 --directory public
+make dev
 ```
 
-- Main site: http://localhost:8000
-- snowz page: http://localhost:8000/snowz.html
+Serves the site at http://localhost:3000 and reloads the page as you edit. The snowz page is at http://localhost:3000/snowz.html.
+
+`make build` runs `main.go`, which renders `pages/index/content.md` with the `minimal` theme into `public/`. Site data lives in `ink.yaml`.
+
+## Updating inkssg
+
+```
+go get github.com/snowztech/inkssg@latest && go mod tidy
+```
 
 ## Files
 
