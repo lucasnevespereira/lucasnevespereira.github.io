@@ -17,7 +17,7 @@ I build open-source tools, lately under [snowztech](https://snowztech.com). I lo
 - **[vikusha](https://github.com/snowztech/vikusha)** Go framework for AI assistants
 - **[tvcask](https://tvcask.com)** your watch history, kept
 - **[barecms](https://barecms.dev)** headless cms
-- **[pingbuddy](https://pingbuddy.io)** uptime and cron monitor
+- **[pingbuddy](https://pingbuddy.snowztech.com)** uptime and cron monitor
 - **[resb](https://github.com/lucasnevespereira/resb)** json resume cli
 - **[onport](https://github.com/lucasnevespereira/onport)** port inspector
 - **[dashmin](https://github.com/lucasnevespereira/dashmin)** terminal database metrics
